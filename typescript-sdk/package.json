@@ -1,0 +1,19 @@
+{
+  "name": "typescript-sdk",
+  "version": "1.0.0",
+  "description": "GitHub Copilot SDK for TypeScript demo",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "pnpm tsx index.ts",
+    "chat": "pnpm tsx chat.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.0",
+  "dependencies": {
+    "@github/copilot-sdk": "^0.1.26",
+    "tsx": "^4.21.0"
+  }
+}
